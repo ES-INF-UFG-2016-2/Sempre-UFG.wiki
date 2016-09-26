@@ -87,6 +87,7 @@ A Gerência de Configuração trabalhará em alto nível sob os seguintes conjun
 | Plataforma de programação | [Java (JDK)](http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html) | 1.8 |
 | Ambiente de Desenvolvimento (IDE) | [IntelliJ IDEA Community](https://www.jetbrains.com/idea) | 2016 ou superior |
 | Integração contínua | [Travis CI](https://travis-ci.org) |    |
+| Análise Estática de Qualidade de Código | [SonarQube]() |    |
 | Repositório de documentação | [GitHub Wiki](./) |   |
 | Editor de texto *Markdown* | [Atom](http://atom.io) | 1.8.0 ou superior |
 | Editor de diagramas | [Astah Community]() | 6.9.0 ou superior |
@@ -97,7 +98,16 @@ A Gerência de Configuração trabalhará em alto nível sob os seguintes conjun
 
 ##### Tecnologias
 
-> TO-DO
+| Tipo | Tecnologia | Versão |
+|------|------------|--------|
+| Container de Desenvolvimento| [Apache Tomcat](http://tomcat.apache.org) | 7.33 ou superior |
+| Linguagem de Programação | [Java](http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html) | 8 Update 91 |
+| Framework Web | [Java Servlet](https://jcp.org/en/jsr/detail?id=315) | 3.0 ou superior  |
+| Banco de Dados | [MariaDB](https://mariadb.org/) | 5.5 |
+| Framework de Apresentação | [Java ServerFaces](https://javaserverfaces.java.net/) | 2.3.0 ou superior |
+| Linguagem de Apresentação Dinâmica (Front-end) | [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) | EcmaScript3 ou superior |
+| Framework de Estilo | [Twitter Bootstrap](http://getbootstrap.com/) | 3.0 ou superior |
+| Framework de Conteúdo Dinâmico (Front-end)| [JQuery](https://jquery.com/) | 3.0 ou superior |
 
 ### 3.3. Identificação da Configuração
 
@@ -129,6 +139,7 @@ O código-fonte no *repositório principal* deve seguir os [convenções de cód
 ##### Frequência de commit
 
 * Pelo menos **1x por semana** por funcionalidade delegada ao membro da equipe.
+* Os commits devem ser enviados ("pushados") ao repositório principal semanalmente. **Não devem ser feitos commits apenas localmente** na máquina do desenvolvedor, mesmo que eles tenham sido feitos na frequência estipulada acima.
 
 ### 3.5. Branches
 
