@@ -5,8 +5,8 @@
 
 ### Gerência de Projeto
 
-* [Documento de Concepção de Software **(PDF)**](./Extras/Documentos do professor Juliano/Concepção de Software-Para Sempre UFG-2016.pdf)
-* [Diretrizes para Membros da Equipe **(PDF)**](./Extras/Documentos do professor Juliano/Diretrizes para Membros da Equipe.pdf)
+* [Documento de Concepção de Software](./Extras/Documentos-do-professor-Juliano/Concepcao-de-Software-Para-Sempre-UFG-2016.pdf) **(PDF)**
+* [Diretrizes para Membros da Equipe](./Extras/Documentos-do-professor-Juliano/Diretrizes-para-Membros-da-Equipe.pdf) **(PDF)**
 
 ### Gerência de Configuração
 
@@ -14,4 +14,4 @@
 
 ### Engenharia de Requisitos
 
-* [Requisitos de Software **(PDF)**](Extras/Documentos do professor Juliano/Requisitos de Software-Para Sempre UFG-2016.pdf)
+* [Requisitos de Software](Extras/Documentos-do-professor-Juliano/Requisitos-de-Software-Para-Sempre-UFG-2016.pdf) **(PDF)**
