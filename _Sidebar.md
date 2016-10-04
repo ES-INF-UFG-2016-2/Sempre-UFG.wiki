@@ -15,3 +15,7 @@
 ### Engenharia de Requisitos
 
 * [Requisitos de Software](Extras/Documentos-do-professor-Juliano/Requisitos-de-Software-Para-Sempre-UFG-2016.pdf) **(PDF)**
+
+### Arquitetura
+
+* [Características de Usabilidade](Características de Usabilidade)
