@@ -20,3 +20,4 @@
 
 * [Características de Usabilidade](Características de Usabilidade)
 * [Documento de Especificação de Interface](Documento de Especificação de Interface)
+* [Diagramas de Arquitetura](Diagramas de Arquitetura)
