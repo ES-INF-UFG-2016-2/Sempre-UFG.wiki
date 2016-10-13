@@ -43,32 +43,76 @@ Ao entrar na sessão "Graduação" o usuário verá seus dados conforme a(s) tel
 
 O usuário não pode alterar ou incluir dados de graduações realizadas na UFG.
 
-#### Adicionar graduação
+#### Adicionar ou atualizar graduação
 
-Ao clicar em "Adicionar outra graduação" o usuário poderá adicionar uma graduação realizada em outra IES
+Ao clicar em **"Adicionar outra graduação"** o usuário poderá adicionar uma graduação realizada em outra IES.
 
-![Adicionar Graduação](Anexos/REQ/Prototipos/RF-AtualEgres/adicionarGraduacao.png)
+Após adicionar uma graduação de outra IES o usuário pode posteriormente **atualizar** seus dados por meio de um botão "Atualizar". A tela será a mesma, porém os campos salvos no sistema já aparecem preenchidos.
 
-#### Atualizar graduação
+O dropdown do campo **"Nível"** possui as seguintes opções:
 
-![Atualizar Graduação](Anexos/REQ/Prototipos/RF-AtualEgres/atualizarGraduacao.png)
+- Bacharelado
+- Licenciatura
+
+O dropdown do campo **"Tipo de instituição"** possui as seguintes opções:
+
+- Pública
+- Privada
+- Autônoma
+
+
+![Adicionar Graduação](Anexos/REQ/Prototipos/RF-AtualEgres/atualizarGraduacao.png)
+
 
 ### 1.4 Pós-graduação
 
 Ao entrar na sessão "Pós-graduação" o usuário verá seus dados conforme a(s) tela(s) abaixo:
 
-![Pós-graduação vazia](Anexos/REQ/Prototipos/RF-AtualEgres/posGraduacaoVazia.png)
 
-![Pós-graduação UFG](Anexos/REQ/Prototipos/RF-AtualEgres/posGraduacaoUFG.png)
+#### Usuário que não fez nenhuma pós-graduação
+Como um egresso pode ainda não ter feito uma pós-graduação, neste caso ele irá se deparar com esta tela:  
+![Pós-graduação vazia](Anexos/REQ/Prototipos/RF-AtualEgres/posGraduacao.png)
 
-O usuário não pode alterar ou incluir dados de pós-graduações realizadas na UFG.
+#### Usuário que fez alguma pós-graduação
+![Pós-graduação UFG](Anexos/REQ/Prototipos/RF-AtualEgres/posGraduacaoInserida.png)
 
-#### Adicionar Pós-graduação
 
-Ao clicar em "Adicionar outra Pós-graduação" o usuário poderá adicionar uma graduação realizada em outra IES
 
-![Adicionar Pós-graduação](Anexos/REQ/Prototipos/RF-AtualEgres/adicionarPosGraduacao.png)
+#### Adicionar ou atualizar Pós-graduação
 
-#### Atualizar Pós-graduação
+O processo de atualizar ou adicionar uma pós-graduação é o mesmo explicado anteriormente para graduação, porém com algumas mudanças nos campos.
 
-![Atualizar Pós-gradualção](Anexos/REQ/Prototipos/RF-AtualEgres/atualizarPosGraduacao.png)
+O dropdown do campo **"Nível"** possui as seguintes opções:
+
+- Mestrado
+- Doutorado
+- Pós- Doutorado
+- Especialização
+
+O dropdown do campo **"Tipo de instituição"** possui as seguintes opções:
+
+- Pública
+- Privada
+- Autônoma
+
+Obs.: Cursos de pós-graduação na UFG são adicionados automáticamente, e não podem ter seus dados alterados
+
+![Adicionar Pós-graduação](Anexos/REQ/Prototipos/RF-AtualEgres/atualizarPosGraduacao.png)
+
+### 1.4 Participações em projetos
+Ao acessar a opção "Partipações em projetos" o usuário acessará a seguinte tela:
+
+![Participações em projetos](Anexos/REQ/Prototipos/RF-AtualEgres/participacoesProjetos.png)
+
+#### Adicionar participação
+
+![Adicionar participação](Anexos/REQ/Prototipos/RF-AtualEgres/atualizarParticipacoesProjetos.png)
+
+### 1.5 Carreira
+Ao acessar a opção "Carreira" o usuário acessará a seguinte tela:
+
+![Carreira](Anexos/REQ/Prototipos/RF-AtualEgres/carreira.png)
+
+#### Carreira ainda não preenchida
+
+![Carreira não prenchida](Anexos/REQ/Prototipos/RF-AtualEgres/carreiraVazia.png)
