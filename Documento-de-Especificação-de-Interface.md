@@ -37,7 +37,7 @@ Ao entrar na sessão "Ensino Médio" o usuário verá seus dados conforme a(s) t
 
 ![Ensino Médio](Anexos/REQ/Prototipos/RF-AtualEgres/ensinoMedio.png)
 
-Caso o usuário clique em "Solicitar alteração", será levado a esta [tela](#16-Solicitar-alteração)
+Caso o usuário clique em "Solicitar alteração", será levado a esta [tela](###16-Solicitar-alteração)
 
 ### 1.3 Graduação
 
