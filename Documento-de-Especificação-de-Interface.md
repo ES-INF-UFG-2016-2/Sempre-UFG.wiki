@@ -37,7 +37,7 @@ Ao entrar na sessão "Ensino Médio" o usuário verá seus dados conforme a(s) t
 
 ![Ensino Médio](Anexos/REQ/Prototipos/RF-AtualEgres/ensinoMedio.png)
 
-Caso o usuário clique em "Solicitar alteração", será levado a esta [tela](###16-Solicitar-alteração)
+Caso o usuário clique em "Solicitar alteração", será levado a esta [tela](#16-solicitar-altera%C3%A7%C3%A3o)
 
 ### 1.3 Graduação
 
@@ -68,7 +68,7 @@ O dropdown do campo **"Tipo de instituição"** possui as seguintes opções:
 
 ![Adicionar Graduação](Anexos/REQ/Prototipos/RF-AtualEgres/atualizarGraduacao.png)
 
-Caso o usuário queira **atualizar** algum dado de uma graduação realizada na UFG, deverá clicar em "Solicitar Alteração". Ele será levado a esta [tela](#16-Solicitar-alteração)
+Caso o usuário queira **atualizar** algum dado de uma graduação realizada na UFG, deverá clicar em "Solicitar Alteração". Ele será levado a esta [tela](#16-solicitar-altera%C3%A7%C3%A3o)
 
 
 ### 1.4 Pós-graduação
@@ -104,7 +104,7 @@ Obs.: Cursos de pós-graduação na UFG são adicionados automáticamente, e nã
 
 ![Adicionar Pós-graduação](Anexos/REQ/Prototipos/RF-AtualEgres/atualizarPosGraduacao.png)
 
-Caso o usuário queira **atualizar** algum dado de uma pós-graduação realizada na UFG, deverá clicar em "Solicitar Alteração". Ele será levado a esta [tela](#16-Solicitar-alteração)
+Caso o usuário queira **atualizar** algum dado de uma pós-graduação realizada na UFG, deverá clicar em "Solicitar Alteração". Ele será levado a esta [tela](#16-solicitar-altera%C3%A7%C3%A3o)
 
 ### 1.4 Participações em projetos
 Ao acessar a opção "Partipações em projetos" o usuário acessará a seguinte tela:
