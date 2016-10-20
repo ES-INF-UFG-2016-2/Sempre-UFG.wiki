@@ -13,14 +13,14 @@ Sumário
 	- [3. A Gerência de Configuração](#3-a-gerncia-de-configurao)
 		- [3.1. Artefatos da Gerência de Configuração](#31-artefatos-da-gerncia-de-configurao)
 		- [3.2. Ferramentas e Tecnologias](#32-ferramentas-e-tecnologias)
-	- [3.3. Identificação da Configuração](#33-identificao-da-configurao)
-	- [3.4. Commits](#34-commits)
-	- [3.5. Branches](#35-branches)
-	- [3.6. Estrutura dos Repositórios](#36-estrutura-dos-repositrios)
-		- [3.6.1. Repositório principal](#361-repositrio-principal)
-		- [3.6.2. Repositório Wiki](#362-repositrio-wiki)
-	- [3.7. Controle de mudanças](#37-controle-de-mudanas)
-	- [3.8. Baselines](#38-baselines)
+		- [3.3. Identificação da Configuração](#33-identificao-da-configurao)
+		- [3.4. Commits](#34-commits)
+		- [3.5. Branches](#35-branches)
+		- [3.6. Estrutura dos Repositórios](#36-estrutura-dos-repositrios)
+			- [3.6.1. Repositório principal](#361-repositrio-principal)
+			- [3.6.2. Repositório Wiki](#362-repositrio-wiki)
+		- [3.7. Controle de mudanças](#37-controle-de-mudanas)
+		- [3.8. Baselines](#38-baselines)
 
 <!-- /TOC -->
 
@@ -232,7 +232,6 @@ O fluxo de desenvolvimento de software com as cinco branches no repositório do 
 >			* ***utils***
 >				* Demais testes
 
-> TO-DO pegar lista de artefatos de software (tipo "EAP")
 
 #### 3.6.2. Repositório Wiki
 
