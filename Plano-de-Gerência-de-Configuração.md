@@ -109,7 +109,7 @@ A Gerência de Configuração trabalhará em alto nível sob os seguintes conjun
 | Framework de Estilo | [Twitter Bootstrap](http://getbootstrap.com/) | 3.0 ou superior |
 | Framework de Conteúdo Dinâmico (Front-end)| [JQuery](https://jquery.com/) | 3.0 ou superior |
 
-### 3.3. Identificação da Configuração
+#### 3.3. Identificação da Configuração
 
 Todos os artefatos gerados no projeto – com exceção do código fonte no *repositório principal* – terão o seguinte método de identificação:
 
@@ -123,7 +123,7 @@ Todos os artefatos gerados no projeto – com exceção do código fonte no *rep
 
 O código-fonte no *repositório principal* deve seguir os [convenções de código do Java](http://javascript.crockford.com/javacodeconventions.pdf) e os padrões da [Fábrica de Software do INF/UFG](http://fabrica.inf.ufg.br).
 
-### 3.4. Commits
+#### 3.4. Commits
 
 ##### Padrão de mensagem de commit
 
@@ -141,7 +141,7 @@ O código-fonte no *repositório principal* deve seguir os [convenções de cód
 * Pelo menos **1x por semana** por funcionalidade delegada ao membro da equipe.
 * Os commits devem ser enviados ("pushados") ao repositório principal semanalmente. **Não devem ser feitos commits apenas localmente** na máquina do desenvolvedor, mesmo que eles tenham sido feitos na frequência estipulada acima.
 
-### 3.5. Branches
+#### 3.5. Branches
 
 O repositório de código fonte deve ter no mínimo 5 branches:
 
@@ -176,11 +176,63 @@ O fluxo de desenvolvimento de software com as cinco branches no repositório do 
 
 ![Politica-de-GCO](Anexos/GCO/Plano-de-Gerencia-de-Configuracao/Politica-de-GCO.png)
 
-### 3.6. Estrutura dos Repositórios
+#### 3.6. Estrutura dos Repositórios
 
 #### 3.6.1. Repositório principal
 
-> TO-DO estrutura de diretórios (depende da tecnologia)
+##### Estrutura de pastas (Git)
+
+> * ***anexos***
+>    - ***Arquitetura***
+>		+ *Arquivos de anexo para arquitetura (diagramas, planos)*
+>    - ***Teste***
+>		+ *Arquivos de anexo para testes*
+> * ***db***
+>    - ***ddl***
+>		+ *Arquivos .sql de DDL*
+>    - ***dml***
+>		+ *Arquivos .sql de DML*
+> * ***src***
+>    - ***main***
+>		+ ***resources***
+>			* Recursos
+>		+ ***java/br/ufg/inf/***
+>			* ***abstratas***
+>				* Classes abstratas
+>			* ***config***
+>				* Classes configurações
+>			* ***dao***
+>				* Classes de Data Access Object ou conexão ao banco
+>			* ***enums***
+>				* Classes de enum
+>			* ***interfaces***
+>				* Interfaces java
+>			* ***modelo***
+>				* Classes de entidade
+>			* ***servico***
+>				* Classes de serviço com regras de negócio
+>			* ***servlet***
+>				* Classes de comunicação HTTP
+>			* ***utils***
+>				* Classes utilitárias / ferramentas
+>    - ***test***
+>		+ ***resources***
+>			* Recursos para testes
+>		+ ***java/br/ufg/inf/***
+>			* ***config***
+>				* Classes que testam configurações configurações
+>			* ***dao***
+>				* Classes que testam persistência no banco
+>			* ***modelo***
+>				* Classes que testam entidades / requisitos de dados
+>			* ***servico***
+>				* Classes que testam regras de negócio
+>			* ***servlet***
+>				* Classes que testam comunicação HTTP
+>			* ***utils***
+>				* Demais testes
+
+> TO-DO pegar lista de artefatos de software (tipo "EAP")
 
 #### 3.6.2. Repositório Wiki
 
