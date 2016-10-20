@@ -17,9 +17,9 @@ Sumário
 		- [3.4. Commits](#34-commits)
 		- [3.5. Branches](#35-branches)
 		- [3.6. Estrutura dos Repositórios](#36-estrutura-dos-repositrios)
-			- [3.6.1. Repositório principal](#361-repositrio-principal)
-			- [3.6.2. Repositório Wiki](#362-repositrio-wiki)
-		- [3.7. Controle de mudanças](#37-controle-de-mudanas)
+			- [3.6.1. Repositório principal](#361-repositório-principal)
+			- [3.6.2. Repositório Wiki](#362-repositório-wiki)
+		- [3.7. Controle de mudanças](#37-controle-de-mudanças)
 		- [3.8. Baselines](#38-baselines)
 
 <!-- /TOC -->
