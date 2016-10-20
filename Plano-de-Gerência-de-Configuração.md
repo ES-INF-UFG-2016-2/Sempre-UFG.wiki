@@ -178,7 +178,7 @@ O fluxo de desenvolvimento de software com as cinco branches no repositório do 
 
 #### 3.6. Estrutura dos Repositórios
 
-#### 3.6.1. Repositório principal
+##### 3.6.1. Repositório principal
 
 ##### Estrutura de pastas (Git)
 
@@ -233,7 +233,7 @@ O fluxo de desenvolvimento de software com as cinco branches no repositório do 
 >				* Demais testes
 
 
-#### 3.6.2. Repositório Wiki
+##### 3.6.2. Repositório Wiki
 
 O repositório será acessado através do site e por repositório Git, no qual este deve seguir a seguinte estrutura:
 
@@ -262,7 +262,7 @@ O repositório será acessado através do site e por repositório Git, no qual e
 
 > TO-DO pegar lista de artefatos de software (tipo "EAP")
 
-### 3.7. Controle de mudanças
+#### 3.7. Controle de mudanças
 
 * Gerenciamento de issues (também chamados de "**pacotes de trabalho**")
 	* 4 principais tipos:
@@ -286,7 +286,7 @@ O repositório será acessado através do site e por repositório Git, no qual e
 	* Analisadas pelos GCO e ferramenta de Integração Contínua (CI).
 		* GCOs usarão "Code Review" para relatar a análise
 
-### 3.8. Baselines
+#### 3.8. Baselines
 
 Para que se dê a criação de uma baseline, é necessário que os GCOs tenham feito a análise das tarefas feitas na iteração do projeto, e as ferramentas de testes automatizados, análises estáticas de código e integração contínua (CI) tenham aprovado todo o código-fonte até aquele ponto do projeto previamente.
 
